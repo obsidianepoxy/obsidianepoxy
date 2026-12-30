@@ -4,7 +4,7 @@ I make random stuff to see what happens.
 
 **[obsidianepoxy.github.io](https://obsidianepoxy.github.io/)** — everything is there.
 
-![obsidian epoxy](https://obsidianepoxy.github.io/assets/badge-obsidian.svg) ![epoxy, sets hard](https://obsidianepoxy.github.io/assets/badge-epoxy.svg)
+![obsidian epoxy](https://obsidianepoxy.github.io/assets/badge-obsidian.svg) ![epoxy](https://obsidianepoxy.github.io/assets/badge-epoxy.svg)
 
 ![stars](https://img.shields.io/github/stars/obsidianepoxy/daily-drop?style=for-the-badge&label=stars&color=0b0b0c)
 ![repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fobsidianepoxy&query=public_repos&label=repos&style=for-the-badge&color=0b0b0c)
