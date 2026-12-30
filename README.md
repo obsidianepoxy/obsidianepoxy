@@ -15,12 +15,15 @@ I make random stuff to see what happens.
 
 ## A few things
 
+- **plank-lang** — a small language that reads like a sentence, in Go, running in the browser. [live](https://obsidianepoxy.github.io/plank-lang/) · [code](https://github.com/obsidianepoxy/plank-lang)
 - **daily-drop** — one new tool every hour, each a single page. [live](https://obsidianepoxy.github.io/daily-drop/) · [code](https://github.com/obsidianepoxy/daily-drop)
 - **dig** — a DNS lookup in a 1994 terminal. [live](https://obsidianepoxy.github.io/dig/) · [code](https://github.com/obsidianepoxy/dig)
 - **liquos** — liquid glass for the web, vanilla CSS. [live](https://obsidianepoxy.github.io/liquos/) · [code](https://github.com/obsidianepoxy/liquos)
 - **techcraft** — a 3D Technic builder, 500 parts in ten bags. [live](https://obsidianepoxy.github.io/techcraft/) · [code](https://github.com/obsidianepoxy/techcraft)
 - **parked** — remember where you left the car. [code](https://github.com/obsidianepoxy/parked)
 - **transformer** — a GPT from scratch in one notebook. [code](https://github.com/obsidianepoxy/transformer)
+- **404** — a 404 page that is a small platformer. [live](https://obsidianepoxy.github.io/404/) · [code](https://github.com/obsidianepoxy/404)
+- **twoed** — one tiny terminal editor, written twice: Dart and Tcl. [code](https://github.com/obsidianepoxy/twoed)
 
 ---
 
